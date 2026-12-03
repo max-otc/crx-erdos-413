@@ -1,0 +1,59 @@
+version: "v0.4"
+project:
+  name: "Erdős Problem 413(ii): a Lean formalisation of Lau's Theorem 1.3"
+  description: >-
+    A Lean 4 proof of part (ii) of Erdős Problem 413, in the Formal Conjectures statement
+    erdos_413.parts.ii: there is some ε > 0 such that infinitely many n are ε-barriers for ω.
+    It formalises C. F. Lau, arXiv:2604.15042v2, Theorem 1.3, and replaces printed steps that do
+    not hold as stated, including the step behind (6.9). Part (i) remains open.
+    Formalisation: Max Guillabert, Co-founder, CRX.
+  authors:
+    - "Max Guillabert"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Max Guillabert"
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11N25", "11N36"]
+sources:
+  - title: "On the Number of Prime Factors of Consecutive Integers"
+    authors: ["C. F. Lau"]
+    type: paper
+    identifier: "arXiv:2604.15042v2"
+    location: "https://arxiv.org/abs/2604.15042v2"
+    relationship: formalizes
+    author_endorsement: not-contacted
+    note: "Theorem 1.3. Printed steps that do not hold as stated, including the step behind (6.9), are replaced; each replacement carries \"Repair\" in its docstring."
+  - title: "Erdős Problem 413"
+    authors: ["Thomas F. Bloom"]
+    type: other
+    location: "https://www.erdosproblems.com/413"
+    relationship: background
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/413.lean"
+    relationship: other
+    note: "Formal statement erdos_413.parts.ii and IsBarrier, copied unchanged (Apache-2.0)."
+  - id: "https://github.com/ibrahimmian36/Signifer"
+    relationship: adapts
+    note: "Reduction.lean (Ibrahim Mian, Shayaan Siddique, Millennium Research; Apache-2.0): the step from Lau's bound to the barrier statement, adapted as listed in the header of Proof.lean."
+status:
+  scope: "Erdős Problem 413(ii) in the Formal Conjectures statement, and Lau's Theorem 1.3."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+  main_results:
+    - "Erdos413.erdos_413.parts.ii"
+    - "Erdos413.lau_theorem_1_3"
+automation:
+  methods:
+    - method: agent
+      tool_setup: "The repairs and the Lean formalisation were produced with AI models in a process run by CRX."
+  notes: "No human mathematician has yet checked the repairs."
+fidelity:
+  divergences: "None. The statement and IsBarrier are copied unchanged from Formal Conjectures."
+review:
+  status: agent-reviewed
+  notes: "Lean build on 2026-12-03 (Lean v4.35.0, Mathlib 56a005855ea1): no sorry; axioms propext, Classical.choice, Quot.sound. Independent AI statement-fidelity check: PASS. No human referee has reviewed the repairs."
+acknowledgements: >-
+  C. F. Lau (theorem and method); Ibrahim Mian and Shayaan Siddique (reduction); the Formal
+  Conjectures authors (statement). Process run by CRX (https://crxfx.com).

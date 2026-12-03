@@ -15,7 +15,9 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 -/
-import Mathlib
+module
+
+public import Mathlib
 
 /-!
 # Erdős Problem 413(ii) through Lau's Theorem 1.3
@@ -35,6 +37,8 @@ import Mathlib
   run by CRX.
 -/
 
+
+public section
 
 namespace Erdos413.Lau.Repair
 
@@ -8867,7 +8871,7 @@ end Erdos413.Lau
 
 namespace Erdos413
 
-def IsBarrier (f : ℕ → ℝ) (n : ℕ) : Prop :=
+@[expose] def IsBarrier (f : ℕ → ℝ) (n : ℕ) : Prop :=
   ∀ m < n, (m : ℝ) + f m ≤ n
 
 open ArithmeticFunction
@@ -8981,3 +8985,5 @@ theorem lau_theorem_1_3 : ∃ C > (0:ℝ), {N : ℕ | 0 < N ∧ ∀ k : ℕ, 1 <
 #print axioms erdos_413.parts.ii
 
 end Erdos413
+
+end

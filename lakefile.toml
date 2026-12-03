@@ -1,6 +1,6 @@
 name = "crx_erdos_413"
 version = "0.1.0"
-defaultTargets = ["Proof"]
+defaultTargets = ["Proof", "Challenge", "Solution"]
 
 [[require]]
 name = "mathlib"
@@ -10,3 +10,11 @@ rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
 [[lean_lib]]
 name = "Proof"
 roots = ["Proof"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

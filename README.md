@@ -7,6 +7,7 @@ The theorem is C. F. Lau's: *On the Number of Prime Factors of Consecutive Integ
 Formalisation: Max Guillabert, Co-founder, [CRX](https://crxfx.com).
 
 - `Proof.lean`: the whole development; it imports Mathlib only.
+- `Challenge.lean`: the two statements, over Mathlib alone. `Solution.lean`: their proofs, from `Proof.lean`.
 - `Erdos413.erdos_413.parts.ii`: the Formal Conjectures statement, with `IsBarrier` copied unchanged.
 - `Erdos413.lau_theorem_1_3`: Lau's Theorem 1.3.
 - Axioms: `propext`, `Classical.choice`, `Quot.sound`.
